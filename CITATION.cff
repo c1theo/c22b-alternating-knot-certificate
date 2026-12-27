@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Exact Dual-Verified Upper Bound C_22b <= 696197/100000 = 6.96197 for the Tight Alternating Knot Constant"
+message: "If you use this certificate or verification suite, please cite it as below."
+type: software
+authors:
+  - family-names: Coleman
+    given-names: Theo
+date-released: "2026-12-29"
+license: MIT
+keywords:
+  - alternating knots
+  - ropelength
+  - torus knots
+  - superhelix
+  - interval arithmetic
+  - computer-assisted proof
